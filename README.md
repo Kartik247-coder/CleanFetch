@@ -1,12 +1,6 @@
 # CleanFetch
 
-> A security-focused web-fetching tool designed to safely retrieve and sanitize untrusted web content before it reaches an AI agent.
 
-[![Python](https://img.shields.io/badge/Python-3.12%2B-blue.svg)](https://www.python.org/)
-[![Docker](https://img.shields.io/badge/Docker-Sandbox-2496ED.svg)](https://www.docker.com/)
-[![License](https://img.shields.io/badge/License-See%20LICENSE-green.svg)](LICENSE)
-
----
 
 ## 📌 Overview
 
